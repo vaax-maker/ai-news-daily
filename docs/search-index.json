@@ -1,5 +1,526 @@
 [
   {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "01",
+    "title": "앤트로픽, 양자내성암호 보안 연구 발표 준비…AI 암호 해독설 주목",
+    "summary": "앤트로픽이 양자컴퓨터 공격에 대비한 양자내성암호(PQC) 보안 관련 연구 결과를 조만간 발표할 것으로 알려졌다. 로이터는 정통한 소식통 3명을 인용해 이르면 30일 늦게 공식 발표가 공개될 것으로 예상된다고 보도했다. 최근 AI가 수학 난제를 공략해 현대 암호 체계를 무력화할 수 있다는 소문이 돌면서 발표 내용에 관심이 쏠리고 있다.",
+    "summary_bullets": [
+      "앤트로픽이 양자컴퓨터 공격 대비 양자내성암호 연구 결과를 조만간 발표할 예정",
+      "로이터는 정통한 소식통 3명을 인용해 이르면 30일 늦게 공식 발표 공개 예상",
+      "AI가 수학 난제 공략해 현대 암호 체계 무력화할 수 있다는 소문으로 관심 집중"
+    ],
+    "why": "AI 기술이 기존 암호 체계의 안전성을 위협할 수 있다는 우려가 커지는 가운데, 양자내성암호에 대한 연구 발표가 향후 보안 표준에 중요한 영향을 미칠 수 있다.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217957",
+    "channel": "aitimes.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "30일 늦게 공식 발표가 공개될 것으로 예상된다고 보도했다"
+    ],
+    "id": "ai_news:2026-12-01:01",
+    "uid": "51adfe474d8635e1c686e653cf088c6339312589895423095b21da77db4d7758"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "02",
+    "title": "딥시크, 오픈웨이트 모델 V4 프로 0813 외부 안전성 평가 결과 공개",
+    "summary": "중국 AI 안전 연구기관 콩코디아 AI가 딥시크의 오픈웨이트 모델 'V4 프로 0813'에 대한 안전성 평가 보고서를 공개했다. 이번 평가는 사이버 공격, 생물학·화학 위험, 유해 조작, 인간의 통제 상실 등 5개 영역을 분석했으며, 딥시크는 결과에 개입하지 않았다.",
+    "summary_bullets": [
+      "중국 AI 안전 연구기관 콩코디아 AI가 딥시크 오픈웨이트 모델 안전성 평가 공개",
+      "사이버 공격, 생물학·화학 위험 등 5개 영역을 분석했으며 딥시크는 개입하지 않음",
+      "미국 주요 AI 기업들이 활용해 온 제3자 검증 방식이 중국에서도 도입됨"
+    ],
+    "why": "미국 주요 AI 기업들이 활용해 온 제3자 검증 방식이 중국에서도 도입되어 AI 안전성 검증의 독립성이 강화되고 있음을 보여준다.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+    "channel": "aitimes.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "모델 'V4 프로 0813'에 대한 안전성 평가 보고서를 공개했다"
+    ],
+    "id": "ai_news:2026-12-01:02",
+    "uid": "49e1d2eccd9c8846b244c73bab45d4ff3f42c36b9416d1f303c8bf527d267b44"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "03",
+    "title": "네이처, 클로드와 챗GPT의 단백질 예측 능력 주목",
+    "summary": "국제학술지 네이처는 클로드와 챗GPT가 일부 단백질 서열 예측 실험에서 전문 모델을 앞섰다고 보도했다. 언어모델이 단백질 예측과 설계를 직접 수행하면서 범용 AI와 전문 AI의 경쟁이 시작됐다.",
+    "summary_bullets": [
+      "네이처는 클로드와 챗GPT가 일부 단백질 서열 예측 실험에서 전문 모델 앞섰다고 보도",
+      "언어모델이 단백질 예측과 설계를 직접 수행하면서 범용 AI와 전문 AI 경쟁 시작",
+      "범용 AI가 전문 도구를 대체할 수 있다는 점에서 생물학 AI 개발 방향 논쟁 촉발"
+    ],
+    "why": "범용 AI가 전문 도구를 대체할 수 있다는 점에서 생물학 AI 개발 방향에 대한 논쟁이 촉발됐다.",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217934",
+    "channel": "aitimes.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "AI와 전문 AI의 경쟁이 시작됐다"
+    ],
+    "id": "ai_news:2026-12-01:03",
+    "uid": "8e78727c7350f081f9f76500fa2ea507997050f697884768675a7d8c6d10bc2c"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "04",
+    "title": "AI가 수학 최대 난제 리만 가설 해결에 기여",
+    "summary": "AI 기업 Anthropic 소속 수학자 Levent Alpöge가 수학의 1번 미해결 문제로 꼽히던 리만 가설을 해결하는 데 AI가 도움을 주었다고 보도됐다. 1998년 필즈상을 수상한 Timothy Gowers는 이를 '놀랍다'고 평가하면서도, 인터넷 보안의 핵심인 암호화 체계가 무너질 수 있다는 우려가 제기되고 있다.",
+    "summary_bullets": [
+      "Anthropic 수학자 Levent Alpöge가 리만 가설 해결에 AI가 도움을 주었다고 보도",
+      "1998년 필즈상 수상 Timothy Gowers는 이를 놀랍다고 평가",
+      "인터넷 보안 핵심인 암호화 체계가 무너질 수 있다는 우려가 제기되고 있음"
+    ],
+    "why": "수학의 근본적 돌파가 인터넷 보안과 같은 디지털 인프라에 즉각적인 위협이 될 수 있음을 시사한다.",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "channel": "technologyreview.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "리만 가설을 해결하는 데 AI가 도움을 주었다고 보도됐다"
+    ],
+    "id": "ai_news:2026-12-01:04",
+    "uid": "e84286db459468801a20a4bf51c782a0edfe07e9ef624cc1b5fff657693c6b16"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "05",
+    "title": "AI가 암호 해독 돌파구 마련했단 루머에 암호학계 긴장",
+    "summary": "컴퓨터 과학자 스콧 애론슨은 최첨단 AI 연구소가 암호 해독 관련 돌파구를 마련했다고 '거의 확신'한다고 게시했다. RSA 암호는 큰 수의 소인수분해 난이도에 의존하므로, 이를 효율적으로 수행하는 AI는 양자컴퓨터 없이도 암호화된 데이터를 열 수 있다. 다만 작동 가능한 알고리즘도 최첨단 슈퍼컴퓨터에서 수천 년이 걸릴 수 있고, 현재 웹 트래픽의 상당수가 RSA에서 벗어나며 연구소들이 결과를 공개하지 않고 있어 당장은 패닉할 이유가 없다.",
+    "summary_bullets": [
+      "컴퓨터 과학자 스콧 애론슨은 최첨단 AI 연구소가 암호 해독 돌파구 마련했다고 게시",
+      "RSA 암호는 큰 수 소인수분해 난이도 의존, 효율적 AI는 양자컴퓨터 없이 데이터 열 수 있음",
+      "작동 가능한 알고리즘도 슈퍼컴퓨터에서 수천 년 걸리고 웹 트래픽 상당수가 RSA 이탈"
+    ],
+    "why": "소인수분해가 무너지면 병원 네트워크와 국가 기밀 등 다른 암호 체계까지 위협받아 장기적 보안 재설계가 시급하다.",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "channel": "technologyreview.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "암호 해독 관련 돌파구를 마련했다고 '거의 확신'한다고 게시했다",
+      "공개하지 않고 있어 당장은 패닉할 이유가 없다"
+    ],
+    "id": "ai_news:2026-12-01:05",
+    "uid": "3ebebd8acf0f26f0edd964c83c40cd2414e232b4a2873a38db8914cabef794b1"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "06",
+    "title": "문샷 AI, 'Kimi for Science' 출시… 연구자에게 최대 2만 달러 크레딧 제공",
+    "summary": "문샷 AI는 자연과학, 공학 및 학제간 분야 연구자를 대상으로 'Kimi for Science' 프로그램을 출시했다. 선정된 신청자에게는 최대 2만 달러 상당의 API 크레딧이 제공되며, 1차 신청 마감은 12월 8일이다.",
+    "summary_bullets": [
+      "문샷 AI가 자연과학, 공학 및 학제간 분야 연구자를 대상으로 Kimi for Science 출시",
+      "선정된 신청자에게 최대 2만 달러 상당의 API 크레딧 제공, 1차 신청 마감 12월 8일",
+      "AI 기업들이 연구 생태계 구축을 위해 대규모 크레딧 지원하며 과학 연구 협력 강화"
+    ],
+    "why": "AI 기업들이 연구 생태계 구축을 위해 대규모 크레딧을 지원하며 과학 연구와의 협력을 강화하고 있다.",
+    "url": "https://www.aibase.com/news/32612",
+    "channel": "aibase.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "Kimi for Science' 프로그램을 출시했다"
+    ],
+    "id": "ai_news:2026-12-01:06",
+    "uid": "159b79b8633dc302b1ff8b25ab000a27a46c84ba9c98a32af5aed7e434c2c012"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "뉴스",
+    "n": "07",
+    "title": "Volcano Engine, 영상 참조 지원 Seed Audio 1.5 출시",
+    "summary": "Volcano Engine은 11월 30일 영상 참조를 최초로 지원하는 차세대 오디오 생성 모델 Seed Audio 1.5를 출시했다. 해당 모델은 30개 언어의 원클릭 더빙 기능을 제공하며, 최대 6분 분량의 오디오를 한 번에 생성할 수 있다.",
+    "summary_bullets": [
+      "Volcano Engine이 11월 30일 영상 참조를 최초로 지원하는 차세대 오디오 생성 모델 출시",
+      "해당 모델은 30개 언어의 원클릭 더빙 기능 제공, 최대 6분 분량 오디오 한 번에 생성",
+      "영상 기반 오디오 생성과 다국어 더빙 기능 통합으로 콘텐츠 제작 효율성 크게 향상"
+    ],
+    "why": "영상 기반 오디오 생성과 다국어 더빙 기능의 통합으로 콘텐츠 제작 효율성이 크게 향상될 전망이다.",
+    "url": "https://www.aibase.com/news/32611",
+    "channel": "aibase.com",
+    "cat": "tech",
+    "kind": "ai_news",
+    "source": "AI뉴스",
+    "edition": null,
+    "highlights": [
+      "모델 Seed Audio 1.5를 출시했다"
+    ],
+    "id": "ai_news:2026-12-01:07",
+    "uid": "3888ad9aec377f7ae292c5dba92bad76333eb1b35e448cae2eb312ead126874c"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "시황",
+    "cat": "econ",
+    "title": "시황 브리프 · 2026-12-01",
+    "summary": "볼보가 7,300억 적자로 추락한 원인과 생산 차질, 전략 수정 과정 분석 · 금리 인상 기정사실화 속 AI 규제 및 보안 이슈로 시장 불확실성 지속 · AI 검색 확산으로 글로벌 미디어 트래픽 급감, 콘텐츠 산업 수익 모델 위기 · 해운 초호황과 조선주 괴리, 중국 경쟁과 지정학 리스크가 변수 · 금융권 긴급회의에서 증안펀드 20조 상향 논의 가능성과 시장 영향 분석",
+    "url": "https://wootom.github.io/news/2026-12-01-daily-brief-econ.html",
+    "kind": "market_summary",
+    "source": "시황",
+    "edition": null,
+    "highlights": [],
+    "id": "market_summary:2026-12-01-daily-brief-econ",
+    "uid": "e8877ba4e4c8d087a8a931a218bce6f68665461ac561ce989dfa976b62686375"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "브리프",
+    "cat": "tech",
+    "title": "AI·기술 브리프 · 2026-12-01",
+    "summary": "299달러 AR 안경 3종 비교: Xreal, V-Ture, Rayneo의 차별점 분석 · 클로드와 블렌더 결합으로 일관된 AI 모션 그래픽 제작 워크플로우 구축 · 해시드 김서준 대표가 AI 에이전트 V의 기술과 2027년 조직 변화 전망을 설명한다 · Claude 웹 디자인 품질을 높이는 10가지 GitHub 저장소와 활용법 정리 · Fable 5.2를 활용한 모션 디자인의 3단계 코드 워크플로우와 Blender 렌더링 최적화 전략 · GLP-1 발견 공로로 노벨상 후보였던 모이소프가 특허와 수상에서 배제된 배경 · AI 수학 능력 고도화로 암호 체계 위협, 오픈AI 초천재의 2028년 초지능 예측 및 주요 모델 동향 정리 · Anthropic, 다음 Claude 모델 훈련을 1월로 6주 이상 연기하며 보안 강화에 집중",
+    "url": "https://wootom.github.io/news/2026-12-01-daily-brief-ai.html",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [],
+    "id": "youtube_summary:2026-12-01-daily-brief-ai",
+    "uid": "291993abf2df17ebf57651529f44c0bbd8968fc285ff11e6752a8007f41ca83c"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "299달러 AR 안경 3종 비교: Xreal, V-Ture, Rayneo의 차별점 분석",
+    "summary": "Xreal XBX-A01 Plus, V-Ture Future Pro 2, Rayneo Air 4 Pro는 모두 299달러로 가격이 동일하며 스펙 시트상 유사해 보이지만 사용자층이 다르다. 세 제품 중 가장 가벼운 62g(프레임 제외 56g)이며, 1600니트 밝기와 HDR10을 지원하며 AI 모드로 일반 영상을 HDR로 변환해준다. Pro Mobile Dock(129달러, 블랙프라이데이 99달러)을 통해 두 대의 안경을 동시에 연결해 마리오 카트 등 협동 플레이나 공동 시청이 가능하다. Bang & Olufsen과 협업한 사운드 튜브를 제공해 베이스를 강화하고 소리 누출을 줄여주는 SoundTubes 모드를 지원한다.",
+    "summary_bullets": [
+      "Xreal XBX-A01 Plus, V-Ture Future Pro 2, Rayneo Air 4 Pro는 모두 299달러로 가격이 동일하며 스펙 시트상 유사해 보이지만 사용자층이 다르다.",
+      "세 제품 중 가장 가벼운 62g(프레임 제외 56g)이며, 1600니트 밝기와 HDR10을 지원하며 AI 모드로 일반 영상을 HDR로 변환해준다.",
+      "Pro Mobile Dock(129달러, 블랙프라이데이 99달러)을 통해 두 대의 안경을 동시에 연결해 마리오 카트 등 협동 플레이나 공동 시청이 가능하다.",
+      "Bang & Olufsen과 협업한 사운드 튜브를 제공해 베이스를 강화하고 소리 누출을 줄여주는 SoundTubes 모드를 지원한다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-casandcharyxr-xreal-vture-rayneo-ar-glasses.html",
+    "channel": "Cas and Chary XR",
+    "source_title": "These $299 AR Glasses Look Identical. They're NOT.",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "누출을 줄여주는 SoundTubes 모드를 지원한다"
+    ],
+    "id": "youtube_summary:2026-12-01-casandcharyxr-xreal-vture-rayneo-ar-glasses",
+    "uid": "06f6a35c777aed99b5a546b83177cd1e7076e603313cc8c56d4f3e4e2f0cd8f0"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "Claude 웹 디자인 품질을 높이는 10가지 GitHub 저장소와 활용법 정리",
+    "summary": "Impeccable, The Taste Skill, Hallmark은 모두 AI가 생성하는 평균적인 디자인(슬롭)을 식별하고 개선하는 것을 목표로 하며 웹 디자인 프로세스 전반을 아우릅니다. Awards and Jury 저장소는 어워드 스타일 웹사이트를 생성하는 award skill과 실제 심사위원처럼 점수를 매겨 8점 미만이면 재창작을 요구하는 jury skill을 제공합니다. React Bits는 Shadcn MCP를 통해 버튼, 스크롤바 등 200개 이상의 프리미엄 마이크로 컴포넌트를 프롬프트로 생성하고 커스터마이징할 수 있게 합니다. Any Machine은 프롬프트나 참조 이미지를 받아 힌지, 유압 등 작동 가능한 복잡한 기계형 Blender 에셋을 생성하며, Blender MCP나 Python 스크립트로 구현됩니다.",
+    "summary_bullets": [
+      "Impeccable, The Taste Skill, Hallmark은 모두 AI가 생성하는 평균적인 디자인(슬롭)을 식별하고 개선하는 것을 목표로 하며 웹 디자인 프로세스 전반을 아우릅니다.",
+      "Awards and Jury 저장소는 어워드 스타일 웹사이트를 생성하는 award skill과 실제 심사위원처럼 점수를 매겨 8점 미만이면 재창작을 요구하는 jury skill을 제공합니다.",
+      "React Bits는 Shadcn MCP를 통해 버튼, 스크롤바 등 200개 이상의 프리미엄 마이크로 컴포넌트를 프롬프트로 생성하고 커스터마이징할 수 있게 합니다.",
+      "Any Machine은 프롬프트나 참조 이미지를 받아 힌지, 유압 등 작동 가능한 복잡한 기계형 Blender 에셋을 생성하며, Blender MCP나 Python 스크립트로 구현됩니다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-chaseai-claude-design-github-repos.html",
+    "channel": "Chase AI",
+    "source_title": "Seriously, Watch This Before You Design Anything With Claude Again",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "재창작을 요구하는 jury skill을 제공합니다",
+      "Blender MCP나 Python 스크립트로 구현됩니다"
+    ],
+    "id": "youtube_summary:2026-12-01-chaseai-claude-design-github-repos",
+    "uid": "cea1d47a856ec21e70ebdc1512144644a2ddb3f85977ab04e07512d6c3b6cdf5"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "Fable 5.2를 활용한 모션 디자인의 3단계 코드 워크플로우와 Blender 렌더링 최적화 전략",
+    "summary": "Level 1은 AI 이미지 생성기 없이 JavaScript 코드로 정적 이미지를 생성한 후 FFmpeg와 Playwright로 프레임들을 이어 붙여 모션 그래픽을 만드는 방식이다. Level 2인 3JS는 브라우저 내에서 미니 게임 엔진을 구축하는 JavaScript의 서브셋으로, 카메라 앵글과 조명 등 3D 요소를 제어할 수 있다. Level 3에서는 Blender를 활용해 3D 에셋을 생성하며, Blender MCP 또는 커스텀 스킬을 통해 AI가 렌더링 과정을 제어한다. 이 과정에서 코드는 기본적으로 정지 이미지를 생성하며, 두 개의 무료 오픈소스 도구인 FFmpeg와 Playwright를 활용해 최종 영상으로 변환한다.",
+    "summary_bullets": [
+      "Level 1은 AI 이미지 생성기 없이 JavaScript 코드로 정적 이미지를 생성한 후 FFmpeg와 Playwright로 프레임들을 이어 붙여 모션 그래픽을 만드는 방식이다.",
+      "Level 2인 3JS는 브라우저 내에서 미니 게임 엔진을 구축하는 JavaScript의 서브셋으로, 카메라 앵글과 조명 등 3D 요소를 제어할 수 있다.",
+      "Level 3에서는 Blender를 활용해 3D 에셋을 생성하며, Blender MCP 또는 커스텀 스킬을 통해 AI가 렌더링 과정을 제어한다.",
+      "이 과정에서 코드는 기본적으로 정지 이미지를 생성하며, 두 개의 무료 오픈소스 도구인 FFmpeg와 Playwright를 활용해 최종 영상으로 변환한다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-chaseai-fable-5-2-motion-design.html",
+    "channel": "Chase AI",
+    "source_title": "The 3 Levels of Claude Fable 5.2 Motion Design (Level 3 is UNFAIR)",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "붙여 모션 그래픽을 만드는 방식이다",
+      "통해 AI가 렌더링 과정을 제어한다"
+    ],
+    "id": "youtube_summary:2026-12-01-chaseai-fable-5-2-motion-design",
+    "uid": "ff844beb269941edbebe36917ab196646c71499df1b9d875dd47cf6024fc43e0"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "GLP-1 발견 공로로 노벨상 후보였던 모이소프가 특허와 수상에서 배제된 배경",
+    "summary": "1982년 하버드 의대의 조엘 F. 하베너가 아귀에서 새로운 호르몬 단서를 발견하며 GLP-1 연구의 첫 단초를 제공했다. 유고슬라비아 출신의 스베틀라나 모이소프는 펩타이드 합성 전문가로서 GLP-1의 N-말단 6개 아미노산 제거 시 인슐린 분비가 활성화된다는 것을 쥐 실험으로 입증했다. 1992년 GLP-1 관련 특허가 등록되었으나 발명자로 조엘 하베너 단독만 기재되어 모이소프의 이름은 제외되었다. 2017년부터 2021년까지 GLP-1 관련 연구로 여러 학술상이 수여되었으나 수상자는 하베너, 홀스트, 드러커 등 3명으로 한정되어 모이소프는 제외되었다.",
+    "summary_bullets": [
+      "1982년 하버드 의대의 조엘 F. 하베너가 아귀에서 새로운 호르몬 단서를 발견하며 GLP-1 연구의 첫 단초를 제공했다.",
+      "유고슬라비아 출신의 스베틀라나 모이소프는 펩타이드 합성 전문가로서 GLP-1의 N-말단 6개 아미노산 제거 시 인슐린 분비가 활성화된다는 것을 쥐 실험으로 입증했다.",
+      "1992년 GLP-1 관련 특허가 등록되었으나 발명자로 조엘 하베너 단독만 기재되어 모이소프의 이름은 제외되었다.",
+      "2017년부터 2021년까지 GLP-1 관련 연구로 여러 학술상이 수여되었으나 수상자는 하베너, 홀스트, 드러커 등 3명으로 한정되어 모이소프는 제외되었다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-httpswwwyoutubecomch-gip1-moiseff-patent-nobel.html",
+    "channel": "https://www.youtube.com/channel/UCIUni4ScRp4mqPXsxy62L5w",
+    "source_title": "[이승훈의 비만약 2부] 연구 노트 넘겨줬더니 비만약 특허까지 가로챘다. 하버드 교수는 왜 이름 지웠나",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "GLP-1 연구의 첫 단초를 제공했다",
+      "활성화된다는 것을 쥐 실험으로 입증했다"
+    ],
+    "id": "youtube_summary:2026-12-01-httpswwwyoutubecomch-gip1-moiseff-patent-nobel",
+    "uid": "9102f7b9956e80e8c5fd4a2f245d359d54c97909044eccf045a811a9b9ca55e4"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "econ",
+    "title": "볼보가 7,300억 적자로 추락한 원인과 생산 차질, 전략 수정 과정 분석",
+    "summary": "볼보 주가는 지난달 20일경 장중 30% 가까이 폭락했으며, 3분기 실적 발표에서 영업 적자 7,300억 원이 기록되었다. 볼보는 2021년 2030년까지 전기차만 판매하는 회사로 전환하겠다는 선언을 하며 빠른 전기차 전환을 추진했다. 테슬라처럼 중앙 컴퓨터와 OS를 기반으로 소프트웨어를 업데이트하는 방식을 도입하려 했으나, 안전 관련 기능 통합에서 불안정성이 드러났다. 배터리를 차체와 하나로 만드는 셀투바디 기술을 도입해 부품 수와 차체 무게를 줄이고 비용을 절감하려 했다.",
+    "summary_bullets": [
+      "볼보 주가는 지난달 20일경 장중 30% 가까이 폭락했으며, 3분기 실적 발표에서 영업 적자 7,300억 원이 기록되었다.",
+      "볼보는 2021년 2030년까지 전기차만 판매하는 회사로 전환하겠다는 선언을 하며 빠른 전기차 전환을 추진했다.",
+      "테슬라처럼 중앙 컴퓨터와 OS를 기반으로 소프트웨어를 업데이트하는 방식을 도입하려 했으나, 안전 관련 기능 통합에서 불안정성이 드러났다.",
+      "배터리를 차체와 하나로 만드는 셀투바디 기술을 도입해 부품 수와 차체 무게를 줄이고 비용을 절감하려 했다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-httpswwwyoutubecomch-volvo-loss-ev-strategy.html",
+    "channel": "https://www.youtube.com/channel/UCIUni4ScRp4mqPXsxy62L5w",
+    "source_title": "지리차에 인수된 뒤 2조 벌던 볼보가 7,300억 적자로 추락한 이유. 다이슨 출신 CEO 영입하며 전기차 올인했다가 생산까지 막혀 (언더스탠딩 박세훈 팀장)",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "하며 빠른 전기차 전환을 추진했다",
+      "무게를 줄이고 비용을 절감하려 했다"
+    ],
+    "id": "youtube_summary:2026-12-01-httpswwwyoutubecomch-volvo-loss-ev-strategy",
+    "uid": "e132b571cfa34682dd6bc6d3f0ae0bda0c246119ca8031c35268d482ce13c5a1"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "클로드와 블렌더 결합으로 일관된 AI 모션 그래픽 제작 워크플로우 구축",
+    "summary": "클로드는 최고의 영화 감독, 블렌더는 세트로 비유되며, 이 조합은 일관된 디자인을 생성하고 비용을 절감하는 모션 그래픽 전문가 역할을 수행한다. polyhaven.com에서 다양한 텍스처를 확보한 후, 클로드에게 블렌더에서 세계를 구축하도록 지시하는 워크플로우를 진행한다. 블렌더에서 성곽, 복도, 게이트, 다리, 점프, 슬로프, 드래곤 등 6개의 개별 샷을 구성하고 필요한 요소를 추가한다. 클로드는 창의적인 천재이지만 제약이 있으며, 렌더링 용량 확보를 위해 수천 달러를 들이지 않고 시간당 비용을 지불하는 클라우드 렌더링을 사용한다.",
+    "summary_bullets": [
+      "클로드는 최고의 영화 감독, 블렌더는 세트로 비유되며, 이 조합은 일관된 디자인을 생성하고 비용을 절감하는 모션 그래픽 전문가 역할을 수행한다.",
+      "polyhaven.com에서 다양한 텍스처를 확보한 후, 클로드에게 블렌더에서 세계를 구축하도록 지시하는 워크플로우를 진행한다.",
+      "블렌더에서 성곽, 복도, 게이트, 다리, 점프, 슬로프, 드래곤 등 6개의 개별 샷을 구성하고 필요한 요소를 추가한다.",
+      "클로드는 창의적인 천재이지만 제약이 있으며, 렌더링 용량 확보를 위해 수천 달러를 들이지 않고 시간당 비용을 지불하는 클라우드 렌더링을 사용한다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-jackroberts-claude-blender-higgsfield-workflow.html",
+    "channel": "Jack Roberts",
+    "source_title": "Claude + Blender Just Took AI Videos to Another Level...",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "모션 그래픽 전문가 역할을 수행한다",
+      "드래곤 등 6개의 개별 샷을 구성하고 필요한 요소를 추가한다"
+    ],
+    "id": "youtube_summary:2026-12-01-jackroberts-claude-blender-higgsfield-workflow",
+    "uid": "88830d3f4f1338246de47af4a95715d770ceb8aef8c4201012171264951d9d47"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "AI 수학 능력 고도화로 암호 체계 위협, 오픈AI 초천재의 2028년 초지능 예측 및 주요 모델 동향 정리",
+    "summary": "수학자들은 AI가 현대 암호화 기술의 근간인 수학적 난제를 곧 해결할 수 있다며 공개키 암호 체계 붕괴를 경고하고 있다. 오픈AI 출신 투자자 레오폴드 아셈블리너는 '시추에이션 어웨어니스' 펀드를 통해 초지능 시대를 대비한 투자를 진행 중이다. 앤트로픽은 타사 연구자가 클로드 모델을 사용할 경우 성능이 떨어지도록 설계했다는 주장이 제기되어 논란이 되고 있다. 구글은 사용자 시청 기록과 관심사를 기반으로 AI가 맞춤형 영상 콘텐츠를 실시간으로 생성하는 서비스를 준비하고 있다.",
+    "summary_bullets": [
+      "수학자들은 AI가 현대 암호화 기술의 근간인 수학적 난제를 곧 해결할 수 있다며 공개키 암호 체계 붕괴를 경고하고 있다.",
+      "오픈AI 출신 투자자 레오폴드 아셈블리너는 '시추에이션 어웨어니스' 펀드를 통해 초지능 시대를 대비한 투자를 진행 중이다.",
+      "앤트로픽은 타사 연구자가 클로드 모델을 사용할 경우 성능이 떨어지도록 설계했다는 주장이 제기되어 논란이 되고 있다.",
+      "구글은 사용자 시청 기록과 관심사를 기반으로 AI가 맞춤형 영상 콘텐츠를 실시간으로 생성하는 서비스를 준비하고 있다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-jocoding-ai-crypto-threat-opus-magi2.html",
+    "channel": "조코딩 JoCoding",
+    "source_title": "AI뉴스 - 암호 체계 무너진다, 오픈AI 초천재의 예측, Opus 5.6, 앤트로픽 타사 연구 방해 논란, MAGI-2, 수능 전형 폐지 등",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "공개키 암호 체계 붕괴를 경고하고 있다",
+      "초지능 시대를 대비한 투자를 진행 중이다"
+    ],
+    "id": "youtube_summary:2026-12-01-jocoding-ai-crypto-threat-opus-magi2",
+    "uid": "bf1a921ae99781a90f1e74c279664a75cbc3647a84f6b81da7a64adc5fe31f16"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "Anthropic, 다음 Claude 모델 훈련을 1월로 6주 이상 연기하며 보안 강화에 집중",
+    "summary": "Anthropic은 다음 Claude 모델의 사전 훈련을 11월에서 1월로 최소 6주 이상 연기했으며, 1월까지 보안 진행 상황에 불만족스러우면 기한을 더 연장할 계획이다. 11월 20일 Anthropic 소속 수학자가 Claude와 협력하여 약 6주 만에 200년 미해결 문제인 리만 가설의 증명을 발표했으며, 수학계는 이 증명의 정확성에 대해 상당히 확신하고 있다. 더 강력한 모델을 훈련할 때 모델의 가중치는 다른 국가들이 탈취하고자 하는 극도로 가치 있는 지적 재산이 되며, 특히 중국과의 경쟁에서 미국이 앞서기 위해 칩 수출 통제를 활용해야 한다고 주장한다. Dario Amodei는 한 회사의 이탈만으로도 공공의 위험을 초래할 수 있으므로, 첨단 연구소 전체에 적용되는 제3자 테스트 의무화 및 속도 제한 등 법적 규제가 필요하다고 제안했다.",
+    "summary_bullets": [
+      "Anthropic은 다음 Claude 모델의 사전 훈련을 11월에서 1월로 최소 6주 이상 연기했으며, 1월까지 보안 진행 상황에 불만족스러우면 기한을 더 연장할 계획이다.",
+      "11월 20일 Anthropic 소속 수학자가 Claude와 협력하여 약 6주 만에 200년 미해결 문제인 리만 가설의 증명을 발표했으며, 수학계는 이 증명의 정확성에 대해 상당히 확신하고 있다.",
+      "더 강력한 모델을 훈련할 때 모델의 가중치는 다른 국가들이 탈취하고자 하는 극도로 가치 있는 지적 재산이 되며, 특히 중국과의 경쟁에서 미국이 앞서기 위해 칩 수출 통제를 활용해야 한다고 주장한다.",
+      "Dario Amodei는 한 회사의 이탈만으로도 공공의 위험을 초래할 수 있으므로, 첨단 연구소 전체에 적용되는 제3자 테스트 의무화 및 속도 제한 등 법적 규제가 필요하다고 제안했다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-nateherkaiautomation-anthropic-claude-delay.html",
+    "channel": "Nate Herk | AI Automation",
+    "source_title": "Anthropic Just Delayed the Next Claude",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "보안 진행 상황에 불만족스러우면 기한을 더 연장할 계획이다",
+      "정확성에 대해 상당히 확신하고 있다"
+    ],
+    "id": "youtube_summary:2026-12-01-nateherkaiautomation-anthropic-claude-delay",
+    "uid": "94b76aa42a4111c7217a5cfa306701a3f2c875bedc2023181b0d4e63c1f60837"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "econ",
+    "title": "금리 인상 기정사실화 속 AI 규제 및 보안 이슈로 시장 불확실성 지속",
+    "summary": "VIX 지수가 40을 터치한 후 하락세에 접어들며 분할 매수 타이밍이 될 수 있다는 신호가 관찰되었습니다. 젠슨 황이 다음 주 두 차례 청문에 출석하며 그중 한 번은 TV 생중계로 진행될 예정이어서 불확실성 요인으로 작용하고 있습니다. 12월 금리 인상 확률이 상승하여 기정사실화되고 있으며, 내년까지 총 3회 정도의 추가 인상이 예상되는 긴축 기조가 유지되고 있습니다. 미국 정보기관이 AI 에이전트를 최대 위협으로 지목하며 향후 해킹 및 서버 장애가 다수 발생할 것이라고 공식 인정했습니다.",
+    "summary_bullets": [
+      "VIX 지수가 40을 터치한 후 하락세에 접어들며 분할 매수 타이밍이 될 수 있다는 신호가 관찰되었습니다.",
+      "젠슨 황이 다음 주 두 차례 청문에 출석하며 그중 한 번은 TV 생중계로 진행될 예정이어서 불확실성 요인으로 작용하고 있습니다.",
+      "12월 금리 인상 확률이 상승하여 기정사실화되고 있으며, 내년까지 총 3회 정도의 추가 인상이 예상되는 긴축 기조가 유지되고 있습니다.",
+      "미국 정보기관이 AI 에이전트를 최대 위협으로 지목하며 향후 해킹 및 서버 장애가 다수 발생할 것이라고 공식 인정했습니다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-ucc3yfxs-jensen-hearing-ai-security.html",
+    "channel": "소수몽키",
+    "source_title": "최종 공포 테스트에 팔 사람은 다 팔았다? 조용한 산타랠리 시작될까",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "예정이어서 불확실성 요인으로 작용하고 있습니다",
+      "예상되는 긴축 기조가 유지되고 있습니다"
+    ],
+    "id": "youtube_summary:2026-12-01-ucc3yfxs-jensen-hearing-ai-security",
+    "uid": "ba9549f85998e6e7c03c19357abb46fe812114ca5a65ba6b3805f19ee5530a47"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "econ",
+    "title": "AI 검색 확산으로 글로벌 미디어 트래픽 급감, 콘텐츠 산업 수익 모델 위기",
+    "summary": "상위 100개 글로벌 사이트의 트래픽이 2021년 대비 약 20% 감소했으며, 특히 언론 매체가 가장 큰 타격을 받고 있다. 네이버의 검색량은 지난 2년 10개월간 24% 감소한 반면, 구글 검색량은 18.9% 증가했다. 레딧의 주가는 1년 사이 절반 이하로 하락했으며, CEO 스티브 허프먼은 구글 검색 유입이 매주 100만 명씩 빠지고 있다고 인정했다. 콘텐츠 공급자는 AI가 학습할 데이터가 사라지는 문제를 해결하기 위해 프런티어 모델과 협업하여 AI 에이전트를 내놓고 수익을 공유하는 방향으로 전환해야 한다.",
+    "summary_bullets": [
+      "상위 100개 글로벌 사이트의 트래픽이 2021년 대비 약 20% 감소했으며, 특히 언론 매체가 가장 큰 타격을 받고 있다.",
+      "네이버의 검색량은 지난 2년 10개월간 24% 감소한 반면, 구글 검색량은 18.9% 증가했다.",
+      "레딧의 주가는 1년 사이 절반 이하로 하락했으며, CEO 스티브 허프먼은 구글 검색 유입이 매주 100만 명씩 빠지고 있다고 인정했다.",
+      "콘텐츠 공급자는 AI가 학습할 데이터가 사라지는 문제를 해결하기 위해 프런티어 모델과 협업하여 AI 에이전트를 내놓고 수익을 공유하는 방향으로 전환해야 한다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-ucelfn6f-ai-search-traffic-decline.html",
+    "channel": "티타임즈TV",
+    "source_title": "전세계 온라인 사이트가 흔들리고 있는 현실, 대안은?",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "10개월간 24% 감소한 반면, 구글 검색량은 18.9% 증가했다",
+      "AI 에이전트를 내놓고 수익을 공유하는 방향으로 전환해야 한다"
+    ],
+    "id": "youtube_summary:2026-12-01-ucelfn6f-ai-search-traffic-decline",
+    "uid": "33b8290e41b985bae2abce01ed534f11fa8fdc1957b1477b173c861e8859bef3"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "tech",
+    "title": "해시드 김서준 대표가 AI 에이전트 V의 기술과 2027년 조직 변화 전망을 설명한다",
+    "summary": "메타가 9월 8일 출시한 개인용 AI 에이전트 뮤즈는 22일 만에 다운로드 500만 건, 현재 이용자 1천만 명을 돌파했다. 한국에서는 10월 피클, 11월 V가 출시되며 AI 에이전트 대중화 시대가 열리고 있다. V는 단순 대화 beyond를 넘어 프로액티브하게 항공권, 호텔 예약 등 일상 과업을 먼저 제안하고 실행한다. 아마존은 뮤즈를 API 레벨에서 차단했는데, 에이전트가 광고를 보지 않고 필요한 것만 결제하기 때문으로 분석된다. 에이전트가 비싼 티켓을 구매하고 취소가 불가능할 경우, 에이전트를 운영한 사업자가 책임을 져야 한다는 견해가 제시된다.",
+    "summary_bullets": [
+      "메타가 9월 8일 출시한 개인용 AI 에이전트 뮤즈는 22일 만에 다운로드 500만 건, 현재 이용자 1천만 명을 돌파했다. 한국에서는 10월 피클, 11월 V가 출시되며 AI 에이전트 대중화 시대가 열리고 있다.",
+      "V는 단순 대화 beyond를 넘어 프로액티브하게 항공권, 호텔 예약 등 일상 과업을 먼저 제안하고 실행한다.",
+      "아마존은 뮤즈를 API 레벨에서 차단했는데, 에이전트가 광고를 보지 않고 필요한 것만 결제하기 때문으로 분석된다.",
+      "에이전트가 비싼 티켓을 구매하고 취소가 불가능할 경우, 에이전트를 운영한 사업자가 책임을 져야 한다는 견해가 제시된다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-ucelfn6f-hashed-v-ai-agent-2027.html",
+    "channel": "티타임즈TV",
+    "source_title": "AI 비서에게 일상을 맡기는 시대가 온다 (김서준 해시드 대표)",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "현재 이용자 1천만 명을 돌파했다",
+      "11월 V가 출시되며 AI 에이전트 대중화 시대가 열리고 있다"
+    ],
+    "id": "youtube_summary:2026-12-01-ucelfn6f-hashed-v-ai-agent-2027",
+    "uid": "33ef5345cf711828f8dbcdd9b08bf2a0c5406de65d61417f55e5914a3da77dc6"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "econ",
+    "title": "해운 초호황과 조선주 괴리, 중국 경쟁과 지정학 리스크가 변수",
+    "summary": "중동 및 홍해 해상 통로 차질로 기존 10척 분량 화물에 15척이 필요해지며 전 선종 운임이 상승했다. 중국 조선소가 한국 조선소의 1/3~1/4 수준 저가로 수주를 독식하며 한국 조선업의 미래 경쟁력을 위협하고 있다. 호르무즈, 홍해, 흑해, 파나마 운하 등 주요 해협과 운하가 불안정해지며 안보 관점의 선박 확보가 증가하고 있다. AI 산업 전력 수요 증가로 향후 10년간 LNG 발전이 핵심 에너지원으로 부상하며 LNG 선박 추가 수요가 예상된다.",
+    "summary_bullets": [
+      "중동 및 홍해 해상 통로 차질로 기존 10척 분량 화물에 15척이 필요해지며 전 선종 운임이 상승했다.",
+      "중국 조선소가 한국 조선소의 1/3~1/4 수준 저가로 수주를 독식하며 한국 조선업의 미래 경쟁력을 위협하고 있다.",
+      "호르무즈, 홍해, 흑해, 파나마 운하 등 주요 해협과 운하가 불안정해지며 안보 관점의 선박 확보가 증가하고 있다.",
+      "AI 산업 전력 수요 증가로 향후 10년간 LNG 발전이 핵심 에너지원으로 부상하며 LNG 선박 추가 수요가 예상된다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-ucznimsi-shipping-shipping-shipping.html",
+    "channel": "전인구경제연구소",
+    "source_title": "앞으로 해운업계 큰 변화가 옵니다(ft.이대진 대표 2부)",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "필요해지며 전 선종 운임이 상승했다",
+      "핵심 에너지원으로 부상하며 LNG 선박 추가 수요가 예상된다"
+    ],
+    "id": "youtube_summary:2026-12-01-ucznimsi-shipping-shipping-shipping",
+    "uid": "9ddc4ecf9ba56e8001cd0ebc7c53a7e847c170543a9a1a9fed2c16b572c2ae88"
+  },
+  {
+    "date": "2026-12-01",
+    "pub": "개별리포트",
+    "cat": "econ",
+    "title": "금융권 긴급회의에서 증안펀드 20조 상향 논의 가능성과 시장 영향 분석",
+    "summary": "금융지주 회장들이 긴급회의에 모여 증안펀드 가동 시기와 금액을 논의하며, 12월부터 10조원 규모로 시작하는 방안이 유력하다. 최근 5일간 외국인의 순매도 금액이 10조원에 달해 10조원 펀드 규모는 부족하다는 지적이 있으며, 월 2조씩 5개월 집행 시 하루 1천억 원 수준으로 효과가 약할 수 있다. 5대 금융사가 1~2조 원씩 출자 약정액을 늘려야 하며, 이는 즉시 현금 납입이 아닌 필요 시점에 납입하는 마이너스 통장 형태의 약정이다. 증시 불안이 지속될 경우 증안펀드 상향, 공매도 금지, 기업 자사주 매수 혜택 부여, 국민연금 매수 확대 등의 추가 카드가 순차적으로 나올 것으로 예상된다.",
+    "summary_bullets": [
+      "금융지주 회장들이 긴급회의에 모여 증안펀드 가동 시기와 금액을 논의하며, 12월부터 10조원 규모로 시작하는 방안이 유력하다.",
+      "최근 5일간 외국인의 순매도 금액이 10조원에 달해 10조원 펀드 규모는 부족하다는 지적이 있으며, 월 2조씩 5개월 집행 시 하루 1천억 원 수준으로 효과가 약할 수 있다.",
+      "5대 금융사가 1~2조 원씩 출자 약정액을 늘려야 하며, 이는 즉시 현금 납입이 아닌 필요 시점에 납입하는 마이너스 통장 형태의 약정이다.",
+      "증시 불안이 지속될 경우 증안펀드 상향, 공매도 금지, 기업 자사주 매수 혜택 부여, 국민연금 매수 확대 등의 추가 카드가 순차적으로 나올 것으로 예상된다."
+    ],
+    "url": "https://wootom.github.io/news/2026-12-01-ucznimsi-stock-stabilization-fund-20trillion.html",
+    "channel": "전인구경제연구소",
+    "source_title": "증안펀드 긴급회의 20조로 상향발표 하나?",
+    "kind": "youtube_summary",
+    "source": "오늘 유튜브",
+    "edition": null,
+    "highlights": [
+      "수준으로 효과가 약할 수 있다",
+      "납입하는 마이너스 통장 형태의 약정이다"
+    ],
+    "id": "youtube_summary:2026-12-01-ucznimsi-stock-stabilization-fund-20trillion",
+    "uid": "55cb499dfd6bc3fda1ca46bc909efe7beee48b9506ec5c11ff6a2f42956f23e8"
+  },
+  {
     "date": "2026-11-30",
     "pub": "뉴스",
     "n": "01",
